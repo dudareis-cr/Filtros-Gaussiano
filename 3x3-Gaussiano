@@ -4,7 +4,7 @@ Execute:  python filtro_gaussiano_3x3.py
 """
 
 # ====== CONFIGURAÇÕES (altere aqui) ======
-ARQUIVO_ENTRADA = "entrada_3x3.pgm"   # aqui você adiciona o nome da imagem que precisa ser limpa -ou seja, a com ruído.
+ARQUIVO_ENTRADA = "entrada.pgm"   # aqui você adiciona o nome da imagem que precisa ser limpa -ou seja, a com ruído.
 ARQUIVO_SAIDA = "saida_gaussiano_3x3.pgm" # imagem filtrada que será criada - esta é a saída.
 LIMITE = 40                       # limite: aqui você altera o limite para 0, 10 ou 40. 
 # =========================================
